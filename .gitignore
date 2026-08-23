@@ -1,0 +1,7 @@
+.env
+weights/*.pt
+data/raw/*
+outputs/*
+__pycache__/
+*.pyc
+.vscode

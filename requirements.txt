@@ -1,0 +1,8 @@
+numpy
+--extra-index-url https://donwload.pytorch.org/whl/cu124
+torch
+torchvision
+
+ultralytics
+opencv-python
+python-dotenv
